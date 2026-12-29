@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Renamed Kriyadhya (formerly AI-TA) in the panel, the activity bar and the commands.
+- On the Visual Studio Marketplace, from the publisher `kriyadhya` (extension `kriyadhya.aita`). If you installed 0.1.2 or earlier from a `.vsix` file, uninstall that copy first: it has the old id `aita.aita`.
+
 ## 0.1.2
 
 - *Review the lab*: the assistant reviews the whole notebook, narrative included.
