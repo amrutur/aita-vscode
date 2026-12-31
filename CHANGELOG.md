@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4
+
+- The assistant has two buttons, *Draft/Check a question* and *Draft/Check the rubric*. With an instruction they draft cells after the selected cell; with the box empty, or a question such as "is this clear?", they review the selected cell's question or its rubric. *Check rubric* and its list are gone.
+- *Check lab*, *Preview as student* and *Upload…* are at the bottom of the panel, as the last steps.
+- "Calling the tutor… (this can take a minute)" shows while the assistant works.
+- When the tutor answers in words instead of cells, the answer is shown rather than the error "The assistant wrote no cells".
+
 ## 0.1.3
 
 - Renamed Kriyadhya (formerly AI-TA) in the panel, the activity bar and the commands.
