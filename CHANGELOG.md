@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7
+
+- The note above a project step says students may write the code with their own AI agent, as the course allows, and the tutor helps them plan, understand the code and judge their results.
+- The student tutor appears when a lab is open in the window but isn't the active editor (after a window reload, say). Before, a student saw "You don't teach a course…" until they clicked into the notebook. That message now also says whether no notebook is open or the open one isn't a course lab.
+
 ## 0.1.6
 
 - **The student tutor.** On a lab downloaded from Kriyadhya, the panel is the student's: the tutor for the question of the selected cell, with replies streamed; Submit; the grade with marks per part, feedback and regrade requests; and a line when the course repository has files to `git pull`. It reads the notebook as it is in the editor, unsaved changes included.
