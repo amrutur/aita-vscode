@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- One assistant button, *Draft/Check with AI*, in place of *Draft/Check a question* and *Draft/Check the rubric*. You can name a question in the box ("Check the rubric of Q3") instead of selecting it.
+
 ## 0.1.4
 
 - The assistant has two buttons, *Draft/Check a question* and *Draft/Check the rubric*. With an instruction they draft cells after the selected cell; with the box empty, or a question such as "is this clear?", they review the selected cell's question or its rubric. *Check rubric* and its list are gone.

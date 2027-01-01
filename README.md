@@ -21,7 +21,7 @@ code --install-extension kriyadhya.aita
 
 **If you installed version 0.1.2 or earlier** from a `.vsix` file, uninstall that copy first (*Extensions* view → the extension → *Uninstall*). It has the old id `aita.aita`, so VS Code treats it as a different extension.
 
-**From a file** (Cursor, VSCodium, or a computer without Marketplace access): download `aita-<version>.vsix` from the [latest release](https://github.com/amrutur/aita-vscode/releases/latest). In VS Code: *Extensions* view → the *…* menu at the top → *Install from VSIX…*, and choose the file, or `code --install-extension aita-0.1.4.vsix`. A copy installed this way doesn't update itself: install the newer `.vsix` the same way, then reload the window.
+**From a file** (Cursor, VSCodium, or a computer without Marketplace access): download `aita-<version>.vsix` from the [latest release](https://github.com/amrutur/aita-vscode/releases/latest). In VS Code: *Extensions* view → the *…* menu at the top → *Install from VSIX…*, and choose the file, or `code --install-extension aita-0.1.5.vsix`. A copy installed this way doesn't update itself: install the newer `.vsix` the same way, then reload the window.
 
 VS Code 1.90 or newer.
 
@@ -36,7 +36,7 @@ The setting `aita.server` sets the address so the panel doesn't ask.
 
 ## Checking a download
 
-Each release lists the SHA-256 of its `.vsix`. To check yours: `sha256sum aita-0.1.4.vsix` (Linux), `shasum -a 256 aita-0.1.4.vsix` (macOS), or `Get-FileHash aita-0.1.4.vsix` (Windows PowerShell).
+Each release lists the SHA-256 of its `.vsix`. To check yours: `sha256sum aita-0.1.5.vsix` (Linux), `shasum -a 256 aita-0.1.5.vsix` (macOS), or `Get-FileHash aita-0.1.5.vsix` (Windows PowerShell).
 
 ---
 
