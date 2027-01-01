@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+- **The student tutor.** On a lab downloaded from Kriyadhya, the panel is the student's: the tutor for the question of the selected cell, with replies streamed; Submit; the grade with marks per part, feedback and regrade requests; and a line when the course repository has files to `git pull`. It reads the notebook as it is in the editor, unsaved changes included.
+- Instructors who teach no course are told to open a lab notebook for the tutor.
+
 ## 0.1.5
 
 - One assistant button, *Draft/Check with AI*, in place of *Draft/Check a question* and *Draft/Check the rubric*. You can name a question in the box ("Check the rubric of Q3") instead of selecting it.
